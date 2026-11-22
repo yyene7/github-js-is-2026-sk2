@@ -1,0 +1,15 @@
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program004\program000b-generator\bin\Debug\net10.0\program000b-generator.exe
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program004\program000b-generator\bin\Debug\net10.0\program000b-generator.deps.json
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program004\program000b-generator\bin\Debug\net10.0\program000b-generator.runtimeconfig.json
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program004\program000b-generator\bin\Debug\net10.0\program000b-generator.dll
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program004\program000b-generator\bin\Debug\net10.0\program000b-generator.pdb
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program004\program000b-generator\obj\Debug\net10.0\program000b-generator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program004\program000b-generator\obj\Debug\net10.0\program000b-generator.AssemblyInfoInputs.cache
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program004\program000b-generator\obj\Debug\net10.0\program000b-generator.AssemblyInfo.cs
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program004\program000b-generator\obj\Debug\net10.0\program000b-generator.csproj.CoreCompileInputs.cache
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program004\program000b-generator\obj\Debug\net10.0\program000b-generator.sourcelink.json
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program004\program000b-generator\obj\Debug\net10.0\program000b-generator.dll
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program004\program000b-generator\obj\Debug\net10.0\refint\program000b-generator.dll
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program004\program000b-generator\obj\Debug\net10.0\program000b-generator.pdb
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program004\program000b-generator\obj\Debug\net10.0\program000b-generator.genruntimeconfig.cache
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program004\program000b-generator\obj\Debug\net10.0\ref\program000b-generator.dll
