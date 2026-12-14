@@ -1,0 +1,15 @@
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program008a-bubble-sort\bin\Debug\net10.0\program008a-bubble-sort.exe
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program008a-bubble-sort\bin\Debug\net10.0\program008a-bubble-sort.deps.json
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program008a-bubble-sort\bin\Debug\net10.0\program008a-bubble-sort.runtimeconfig.json
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program008a-bubble-sort\bin\Debug\net10.0\program008a-bubble-sort.dll
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program008a-bubble-sort\bin\Debug\net10.0\program008a-bubble-sort.pdb
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.GeneratedMSBuildEditorConfig.editorconfig
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.AssemblyInfoInputs.cache
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.AssemblyInfo.cs
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.csproj.CoreCompileInputs.cache
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.sourcelink.json
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.dll
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program008a-bubble-sort\obj\Debug\net10.0\refint\program008a-bubble-sort.dll
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.pdb
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.genruntimeconfig.cache
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program008a-bubble-sort\obj\Debug\net10.0\ref\program008a-bubble-sort.dll
