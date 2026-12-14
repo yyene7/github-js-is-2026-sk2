@@ -1,0 +1,15 @@
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009a-stupne-vitezu-unikatni-poradi\bin\Debug\net10.0\program009a-stupne-vitezu-unikatni-poradi.exe
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009a-stupne-vitezu-unikatni-poradi\bin\Debug\net10.0\program009a-stupne-vitezu-unikatni-poradi.deps.json
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009a-stupne-vitezu-unikatni-poradi\bin\Debug\net10.0\program009a-stupne-vitezu-unikatni-poradi.runtimeconfig.json
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009a-stupne-vitezu-unikatni-poradi\bin\Debug\net10.0\program009a-stupne-vitezu-unikatni-poradi.dll
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009a-stupne-vitezu-unikatni-poradi\bin\Debug\net10.0\program009a-stupne-vitezu-unikatni-poradi.pdb
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009a-stupne-vitezu-unikatni-poradi\obj\Debug\net10.0\program009a-stupne-vitezu-unikatni-poradi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009a-stupne-vitezu-unikatni-poradi\obj\Debug\net10.0\program009a-stupne-vitezu-unikatni-poradi.AssemblyInfoInputs.cache
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009a-stupne-vitezu-unikatni-poradi\obj\Debug\net10.0\program009a-stupne-vitezu-unikatni-poradi.AssemblyInfo.cs
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009a-stupne-vitezu-unikatni-poradi\obj\Debug\net10.0\program009a-stupne-vitezu-unikatni-poradi.csproj.CoreCompileInputs.cache
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009a-stupne-vitezu-unikatni-poradi\obj\Debug\net10.0\program009a-stupne-vitezu-unikatni-poradi.sourcelink.json
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009a-stupne-vitezu-unikatni-poradi\obj\Debug\net10.0\program009a-stupne-vitezu-unikatni-poradi.dll
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009a-stupne-vitezu-unikatni-poradi\obj\Debug\net10.0\refint\program009a-stupne-vitezu-unikatni-poradi.dll
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009a-stupne-vitezu-unikatni-poradi\obj\Debug\net10.0\program009a-stupne-vitezu-unikatni-poradi.pdb
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009a-stupne-vitezu-unikatni-poradi\obj\Debug\net10.0\program009a-stupne-vitezu-unikatni-poradi.genruntimeconfig.cache
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009a-stupne-vitezu-unikatni-poradi\obj\Debug\net10.0\ref\program009a-stupne-vitezu-unikatni-poradi.dll

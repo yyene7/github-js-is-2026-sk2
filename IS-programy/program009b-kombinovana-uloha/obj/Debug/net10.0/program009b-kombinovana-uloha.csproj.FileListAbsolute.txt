@@ -1,0 +1,15 @@
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009b-kombinovana-uloha\bin\Debug\net10.0\program009b-kombinovana-uloha.exe
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009b-kombinovana-uloha\bin\Debug\net10.0\program009b-kombinovana-uloha.deps.json
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009b-kombinovana-uloha\bin\Debug\net10.0\program009b-kombinovana-uloha.runtimeconfig.json
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009b-kombinovana-uloha\bin\Debug\net10.0\program009b-kombinovana-uloha.dll
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009b-kombinovana-uloha\bin\Debug\net10.0\program009b-kombinovana-uloha.pdb
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009b-kombinovana-uloha\obj\Debug\net10.0\program009b-kombinovana-uloha.GeneratedMSBuildEditorConfig.editorconfig
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009b-kombinovana-uloha\obj\Debug\net10.0\program009b-kombinovana-uloha.AssemblyInfoInputs.cache
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009b-kombinovana-uloha\obj\Debug\net10.0\program009b-kombinovana-uloha.AssemblyInfo.cs
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009b-kombinovana-uloha\obj\Debug\net10.0\program009b-kombinovana-uloha.csproj.CoreCompileInputs.cache
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009b-kombinovana-uloha\obj\Debug\net10.0\program009b-kombinovana-uloha.sourcelink.json
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009b-kombinovana-uloha\obj\Debug\net10.0\program009b-kombinovana-uloha.dll
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009b-kombinovana-uloha\obj\Debug\net10.0\refint\program009b-kombinovana-uloha.dll
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009b-kombinovana-uloha\obj\Debug\net10.0\program009b-kombinovana-uloha.pdb
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009b-kombinovana-uloha\obj\Debug\net10.0\program009b-kombinovana-uloha.genruntimeconfig.cache
+C:\Informace A Sys\github-js-is-2026-sk2\IS-programy\program009b-kombinovana-uloha\obj\Debug\net10.0\ref\program009b-kombinovana-uloha.dll

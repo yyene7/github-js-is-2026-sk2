@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "program009b-kombinovana-uloha/1.0.0": {
+        "runtime": {
+          "program009b-kombinovana-uloha.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "program009b-kombinovana-uloha/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
